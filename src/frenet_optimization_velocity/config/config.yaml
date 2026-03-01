@@ -1,0 +1,35 @@
+initialize_solver:
+  weight_t: 1.0
+  weight_jerk: 0.01
+  neglect_w_terms: true
+  neglect_euler: true
+  neglect_centrifugal: true
+  neglect_w_dot: false
+  w_slack_gg: 5
+  w_slack_under: 0.01
+  w_slack_lim: 0.01
+
+configure_solver:
+  qp_solver: PARTIAL_CONDENSING_HPIPM
+  nlp_solver_type: SQP
+  regularize_method: MIRROR
+  qp_solver_iter_max: 100
+  nlp_solver_max_iter: 800
+  globalization: FIXED_STEP
+  globalization_fixed_step_length: 1.0
+  globalization_alpha_min: 0.05
+  globalization_alpha_reduction: 0.7
+  ext_cost_num_hess: true
+  nlp_solver_tol_stat: 0.005
+  nlp_solver_tol_eq: 0.005
+  nlp_solver_tol_ineq: 0.005
+  nlp_solver_tol_comp: 0.005
+  qp_solver_tol_stat: 0.001
+  qp_solver_tol_eq: 0.001
+  qp_solver_tol_ineq: 0.001
+  qp_solver_tol_comp: 0.001
+  integrator_type: IRK
+  integrator_stages: 4
+  integrator_steps: 1
+  newton_iter: 3
+  tf: 800

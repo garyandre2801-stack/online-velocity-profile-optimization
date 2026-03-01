@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frenet-optimization-velocity"
+version = "0.1.0"
+description = "Time-optimal velocity planning in Frenet coordinates using CasADi and acados."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+	{ name = "Gary Guillen", email = "garyandre2801@outlook.com" }
+]
+keywords = ["frenet", "optimal-control", "acados", "casadi", "velocity-planning", "raceline"]
+classifiers = [
+	"Development Status :: 3 - Alpha",
+	"Intended Audience :: Science/Research",
+	"Topic :: Scientific/Engineering",
+	"Topic :: Scientific/Engineering :: Artificial Intelligence",
+	"Topic :: Scientific/Engineering :: Mathematics",
+	"Topic :: Scientific/Engineering :: Physics",
+	"Topic :: Software Development :: Libraries",
+	"Programming Language :: Python :: 3",
+	"Programming Language :: Python :: 3.9",
+	"Programming Language :: Python :: 3.10",
+	"Programming Language :: Python :: 3.11"
+]
+dependencies = [
+	"numpy",
+	"casadi",
+	"acados_template"
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/garyandre2801/online-velocity-profile-optimization"
+Repository = "https://github.com/garyandre2801/online-velocity-profile-optimization"
+Issues = "https://github.com/garyandre2801/online-velocity-profile-optimization/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"frenet_optimization_velocity.config" = ["config.yaml"]

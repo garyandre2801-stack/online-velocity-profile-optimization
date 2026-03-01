@@ -1,0 +1,2 @@
+recursive-include src/frenet_optimization_velocity/config *.yaml
+recursive-include src/frenet_optimization_velocity/config *.py
